@@ -3858,7 +3858,7 @@ categories:
         openSource: false
         description: |
           Client-side browser PDF toolkit to merge, compress, and convert JPG or Word
-          files locally in browser RAM without server uploads or accounts. Note: source
+          files locally in browser RAM without server-uploads or accounts. Note: source
           code is closed-source.
 
   - name: Utilities
