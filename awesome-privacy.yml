@@ -645,6 +645,14 @@ categories:
           PriEco is an independent web search engine with growing index.
           It is EU-based and 100% open source. It allows customization via Goggles.
 
+      - name: SearchWala
+        url: https://github.com/SandeepAi369/SearchWala
+        icon: https://github.com/SandeepAi369.png
+        openSource: true
+        github: SandeepAi369/SearchWala
+        description: |
+          Local meta-search and answer engine in Rust that queries 19 search engines with index-family consensus ranking, local SQLite history, zero telemetry, and Apache-2.0 license.
+
       notableMentions:
       - name: Qwant
         url: https://www.qwant.com
