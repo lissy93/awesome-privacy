@@ -2474,9 +2474,7 @@ categories:
         followWith: iOS & iPadOS
         description: |
           On-device encrypted DNS-over-HTTPS (RFC 8484) client for iPhone and iPad using Apple's local
-          NEPacketTunnelProvider Network Extension with zero remote VPN servers, zero accounts, and zero
-          query logging. Includes 6 built-in resolvers, custom DoH endpoint support, and free browser-local
-          tools for generating Apple .mobileconfig DNS profiles and benchmarking DoH latency.
+          Network Extension, with zero remote VPN servers, zero accounts, and zero query logging.
 
 
     #######################
