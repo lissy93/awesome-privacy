@@ -4777,6 +4777,16 @@ categories:
           with your name, email and commit metadata stripped, optionally over Tor. Anonymity
           isn't perfect, and the hosted service has had abuse-related downtime.
 
+      - name: Destiny Verify
+        url: https://nandai.org/tools
+        icon: https://nandai.org/apple-touch-icon-v7.png
+        github: karany97/destiny
+        openSource: true
+        description: |
+          Zero-dependency MIT local verifier and 20-tool CLI/MCP auditing EU CRA
+          CycloneDX/SPDX SBOMs, C2PA metadata provenance boxes, Trojan Source Unicode,
+          MCP configs, and GitHub Actions locally with zero bytes uploaded.
+
   - name: Smart Home & IoT
     sections:
     - name: Voice Assistants
