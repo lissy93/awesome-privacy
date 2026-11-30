@@ -3862,8 +3862,7 @@ categories:
   - name: Utilities
     sections:
     ##############################
-    
-    ###### Virtual Machines ######
+        ###### Virtual Machines ######
     ##############################
     - name: Virtual Machines
       intro: |
