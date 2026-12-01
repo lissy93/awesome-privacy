@@ -3852,6 +3852,15 @@ categories:
           A self-hosted toolkit for simple and advanced operations to edit, sign
           and prepare your PDF files from within your browser. All processing
           happens locally on your device.
+      - name: Fizzdoc
+        url: https://fizzdoc.com
+        github: kingrishabdugar/fizzdoc
+        icon: https://fizzdoc.com/favicon.svg
+        openSource: true
+        description: |
+          Open-source collection of 95 browser tools for PDFs, photos, audio/video,
+          Office files, and QR codes (including local AI background removal and
+          Whisper) that process everything on your device without uploading files.
 
   - name: Utilities
     sections:
