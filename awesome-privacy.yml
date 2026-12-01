@@ -1047,6 +1047,15 @@ categories:
           multi-folder sync, flagging, filing, signatures, BCC-self, PGP/MIME & more. Install
           OpenKeychain along side it, in order to encrypt/ decrypt emails using OpenPGP.
 
+      - name: Brieftaube
+        url: https://getbrieftaube.com/en/
+        icon: https://getbrieftaube.com/img/icon-256.png
+        openSource: false
+        description: |
+          Local-first native macOS email client (Rust/AppKit). Direct IMAP/SMTP with no
+          intermediary servers or tracking, blocks tracking pixels, checks SPF/DKIM/DMARC,
+          and searches PDFs locally. Free for personal use; proprietary.
+
       wordOfWarning: >
         One disadvantage of mail clients, is that many of them do not support 2FA,
         so it is important to keep your device secured and encrypted
