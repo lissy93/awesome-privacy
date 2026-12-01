@@ -3267,6 +3267,16 @@ categories:
           A modern Material 3 Expressive calendar for Android. Reads, writes, and
           reminds — on top of the system calendar, with zero network access.
 
+      - name: KashCake
+        url: https://kashcake.onekash.org
+        github: OneKashLabs/KashCake
+        androidApp: org.onekash.kashcake
+        followWith: Android
+        icon: https://raw.githubusercontent.com/OneKashLabs/KashCake/main/fastlane/metadata/android/en-US/images/icon.png
+        description: |
+          Birthday and anniversary reminders from your Android contacts. No internet
+          permission, no account, and it never changes your contacts.
+
     ########################
     ###### Scheduling ######
     ########################
