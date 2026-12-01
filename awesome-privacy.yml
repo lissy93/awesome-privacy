@@ -3566,6 +3566,16 @@ categories:
         that would mitigate the need to trust a third party cloud provider.
         Note that some knowledge in securing networks is required.
 
+      - name: HushOS
+        url: https://hushos.com
+        github: HushOS/HushOS
+        openSource: true
+        androidApp: com.hushos.app
+        iosApp: https://apps.apple.com/us/app/hushos-encrypted-cloud-drive/id6831238356
+        description: |
+          End-to-end encrypted drive for web, iOS and Android. Client and server are open source (AGPL) and
+          self-hostable with Docker Compose. EU-hosted, 2 GB free.
+
 
     ############################################
     ###### Paste Bins and Secret Sharing ######
