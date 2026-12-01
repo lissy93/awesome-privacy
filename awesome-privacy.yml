@@ -3852,9 +3852,9 @@ categories:
           A self-hosted toolkit for simple and advanced operations to edit, sign
           and prepare your PDF files from within your browser. All processing
           happens locally on your device.
-      - name: PdfWord
-            url: https://pdfwordtools.pages.dev
-            icon: https://pdfwordtools.pages.dev/assets/icons/icon-192.png
+  - name: PdfWord
+      url: https://pdfwordtools.pages.dev
+        icon: https://pdfwordtools.pages.dev/assets/icons/icon-192.png
         openSource: false
         description: |
           61 free PDF tools that run 100% in your browser. Files never leave your device,
