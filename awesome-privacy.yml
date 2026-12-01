@@ -3558,14 +3558,6 @@ categories:
           Open source apps for web, desktop and mobile, with file sharing and photo backup.
           Free plan available.
 
-      notableMentions: |
-        An alternative option, is to use a cloud computing provider, and implement
-        the syncing functionality yourself, and encrypt data locally before
-        uploading it - this may work out cheaper in some situations.
-        You could also run a local server that you physically own at a secondary location,
-        that would mitigate the need to trust a third party cloud provider.
-        Note that some knowledge in securing networks is required.
-
       - name: HushOS
         url: https://hushos.com
         github: HushOS/HushOS
@@ -3575,6 +3567,14 @@ categories:
         description: |
           End-to-end encrypted drive for web, iOS and Android. Client and server are open source (AGPL) and
           self-hostable with Docker Compose. EU-hosted, 2 GB free.
+
+      notableMentions: |
+        An alternative option, is to use a cloud computing provider, and implement
+        the syncing functionality yourself, and encrypt data locally before
+        uploading it - this may work out cheaper in some situations.
+        You could also run a local server that you physically own at a secondary location,
+        that would mitigate the need to trust a third party cloud provider.
+        Note that some knowledge in securing networks is required.
 
 
     ############################################
