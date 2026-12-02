@@ -2710,6 +2710,18 @@ categories:
           your network, comparable to Pi-hole. Open source, with a web dashboard, encrypted
           DNS, and parental controls. Needs an always-on machine, and some setup knowledge.
 
+      - name: Zen
+        url: https://irbis.sh/zen/
+        icon: https://raw.githubusercontent.com/irbis-sh/zen-desktop/master/assets/logo.svg
+        github: irbis-sh/zen-desktop
+        followWith: Desktop
+        subreddit: IrbisZen
+        discordInvite: zGeQVatAUm
+        description: |
+          System-wide ad-blocker that works in many apps, not just the browser.
+          Runs entirely on your device and supports browser extension-style filter rules, from blocking requests to hiding page elements.
+          Easy to set up and protects privacy, including support for DNS-over-HTTPS.
+
       notableMentions: |
         Some VPNs have ad-tracking blocking features, such as
         [TrackStop with PerfectPrivacy](https://www.perfect-privacy.com/en/features/trackstop?a_aid=securitychecklist).
