@@ -5669,6 +5669,17 @@ categories:
         github: Beep6581/RawTherapee
         icon: https://icons.iconarchive.com/icons/papirus-team/papirus-apps/256/rawtherapee-icon.png
         openSource: true
+      - name: myonlineimages.top
+        followWith: Web
+        description: |
+          A privacy-first collection of 250+ browser-local image editors, compressors,
+          EXIF metadata scrubbers, SVG optimizers, and format converters built from verified
+          open-source tools. Everything runs client-side via WebAssembly and Canvas with
+          zero server uploads and no account required.
+        url: https://myonlineimages.top
+        icon: https://myonlineimages.top/favicon.svg
+        openSource: true
+        securityAudited: false
       - name: PhotoPea
         followWith: Web
         description: |
