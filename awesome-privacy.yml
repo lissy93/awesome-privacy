@@ -3609,15 +3609,6 @@ categories:
     - name: File Drop
       alternativeTo: ['wetransfer', 'send anywhere', 'filemail', 'smash']
       services:
-      - name: Clipy
-        url: https://github.com/JunWeiUp/Clipy
-        github: JunWeiUp/Clipy
-        followWith: macOS, Windows, Android
-        description: |
-          A local-first, open-source clipboard manager and direct file transfer tool for macOS, Windows, and Android.
-          Syncs clipboard history and files over your local network with AES-GCM encryption, without requiring accounts
-          or cloud servers, and optionally supports an end-to-end encrypted relay.
-
       - name: OnionShare
         url: https://onionshare.org/
         github: micahflee/onionshare
@@ -3627,6 +3618,15 @@ categories:
           require installing, but the benefit is that your files are transferred directly to the recipient, without needing to be
           hosted on an interim server. The host needs to remain connected for the duration of the transfer, but once it is complete,
           the process will be terminated.
+
+      - name: Clipy
+        url: https://junweiup.github.io/Clipy/
+        github: JunWeiUp/Clipy
+        icon: https://raw.githubusercontent.com/JunWeiUp/Clipy/main/clipy_flutter/assets/branding/clipy-logo.png
+        followWith: macOS, Windows, Android
+        description: |
+          A local-first, open-source clipboard manager and direct file transfer tool for macOS, Windows, and Android.
+          Syncs over LAN without cloud accounts, with optional E2E relay.
 
       notableMentions: |
         [Instant.io](https://github.com/webtorrent/instant.io), is another peer-to-peer based solution,
