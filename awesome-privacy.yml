@@ -3852,6 +3852,15 @@ categories:
           A self-hosted toolkit for simple and advanced operations to edit, sign
           and prepare your PDF files from within your browser. All processing
           happens locally on your device.
+      - name: FileForge
+        url: https://zhukovskyi.space/tools/fileforge/
+        github: andronaft/FileForge
+        icon: https://zhukovskyi.space/tools/fileforge/icons/icon256.png
+        openSource: true
+        description: |
+          Browser extension (Chrome and Firefox) and web app to merge, split and
+          compress PDFs and to crop, resize and convert images, including HEIC.
+          Files are processed locally in the browser and never uploaded.
 
   - name: Utilities
     sections:
