@@ -81,7 +81,7 @@ corporations, governments, and hackers from logging, storing or selling your per
 	- [Document Tools](#document-tools) (1)
 - **Utilities**
 	- [Virtual Machines](#virtual-machines) (3)
-	- [PGP Managers](#pgp-managers) (9)
+	- [PGP Managers](#pgp-managers) (10)
 	- [Metadata Removal](#metadata-removal) (3)
 	- [Data Erasers](#data-erasers) (8)
 - **Operating Systems**
@@ -1395,11 +1395,12 @@ Tools for signing, verifying, encrypting and decrypting text and files using [Gn
 - **[<img src='https://flowcrypt.com/img/favicons/apple-touch-icon.png?version=69' width='14' alt='' /> FlowCrypt](https://flowcrypt.com)** - Browser extension for using PGP within Gmail, for Chrome and Firefox. Mobile version supported on Android and iOS. 
 - **[<img src='https://icon.horse/icon/www.mailvelope.com' width='14' alt='' /> Mailvelope](https://www.mailvelope.com)** - Mailvelope is an addon for email applications, that makes using PGP very easy for beginners. You can use the hosted version for free, or opt to host your own instance. Works with Gmail, Yahoo, Outlook[…](https://awesome-privacy.xyz/utilities/pgp-managers/mailvelope "View full Mailvelope report") 
 - **[<img src='https://raw.githubusercontent.com/Am-I-Being-Pwned/PGP-Tools/refs/heads/main/apps/pgp/public/icon-128.png' width='14' alt='' /> PGP Tools](https://github.com/Am-I-Being-Pwned/PGP-Tools)** - Encrypt, decrypt, sign and verify OpenPGP messages, plus age encryption. Uses Sequoia-PGP in WASM, keys are encrypted at rest with a password or passkey, and it needs no sensitive permissions, so it c[…](https://awesome-privacy.xyz/utilities/pgp-managers/pgp-tools "View full PGP Tools report") 
+- **[<img src='https://pgp-converter.com/icons/icon-192.png' width='14' alt='' /> PGP Converter](https://pgp-converter.com)** - Encrypts, decrypts, signs and verifies PGP text and makes key pairs in the browser. No ads; works offline and can be self-hosted. Builds are signed, but must be checked by hand. No keyring or file enc[…](https://awesome-privacy.xyz/utilities/pgp-managers/pgp-converter "View full PGP Converter report") 
 
 <details>
 <summary>⚠️ <b>Word of Warning</b></summary>
 
-> Browser extensions are inherently more risky, given how exposed they are and that updates happen automatically. For long-term storage and important keys, prefer a hardware token or offline desktop app.
+> Browser extensions are inherently more risky, given how exposed they are and that updates happen automatically. Browser web apps are similar: the server can send different code on any visit, and a key pasted into a page is exposed to extensions and to the browser itself. For long-term storage and important keys, prefer a hardware token or offline desktop app.
 
 </details>
 
