@@ -2837,6 +2837,13 @@ categories:
         description: |
           Passive Deep Packet Inspection blocker and Active DPI circumvention utility, for Windows.
 
+      - name: Tor Onionoo Relay Intel MCP
+        url: https://mcpstamp.com/free-servers/tor-onionoo-relay-intel-mcp/
+        github: theluckystrike/tor-onionoo-relay-intel-mcp
+        description: |
+          Free open-source Model Context Protocol server for inspecting Tor relay status,
+          exit policies, bandwidth weights, and bridge health via the public Onionoo API.
+
       - name: Proxy Checker
         url: https://ping.eu/proxy/
         icon: https://ping.eu/favicon.ico
