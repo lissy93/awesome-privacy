@@ -1982,6 +1982,12 @@ categories:
           description: |
             Generates temporary disposable email address, to avoid giving your real details.
 
+        - name: Tempmo
+          url: https://tempmo.com/
+          icon: https://tempmo.com/favicon.svg
+          description: |
+            Free disposable temporary email service with no signup, instant inbox, automatic 24-hour expiration, keyless REST API, and Remote MCP server for developers and AI agents.
+
         - name: MXToolBox Mail Headers
           url: https://mxtoolbox.com/Public/Tools/EmailHeaders.aspx
           icon: https://mxtoolbox.com/favicon.ico
