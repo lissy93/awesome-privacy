@@ -1612,6 +1612,20 @@ categories:
           thumbnails using community-submitted versions to stop clickbait.
           **Download**: [Firefox](https://addons.mozilla.org/en-US/firefox/addon/dearrow/) - [Chrome](https://chromewebstore.google.com/detail/dearrow-better-titles-and/enamippconapkdmgfgjchkhakpfinmaj)
 
+      - name: Emojery
+        url: https://emojery.app
+        github: khasky/emojery
+        icon: https://raw.githubusercontent.com/khasky/emojery/main/public/icons/icon-128.png
+        openSource: true
+        description: |
+          Adds emoji reactions beside the Like, Star and vote buttons on supported websites,
+          with no ads, third-party trackers or analytics. Reading counts needs no account;
+          a reaction is published under a pseudonym, never a name or email, and every count
+          can be recounted from a public append-only log with an open-source verifier.
+          **Download**:
+          [Chrome](https://chromewebstore.google.com/detail/emojery/nlkebphkgappggophjobchogdmdiaajd) -
+          [Firefox](https://addons.mozilla.org/firefox/addon/emojery/) -
+          [Edge](https://microsoftedge.microsoft.com/addons/detail/emojery/jbmbhihbhpnidhfmepifgkeblikjdpcp)
       notableMentions:
       - name: Extension source viewer
         url: https://addons.mozilla.org/en-US/firefox/addon/crxviewer
