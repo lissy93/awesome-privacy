@@ -69,6 +69,7 @@ corporations, governments, and hackers from logging, storing or selling your per
 	- [Task Management](#task-management) (3)
 	- [Backup and Sync](#backup-and-sync) (4)
 	- [Cloud Productivity Suites](#cloud-productivity-suites) (4)
+    - [Tooleora](https://tooleora.online) - 63 free, client-side browser utilities for image compression, PDF tools, and calculators with zero server uploads.
 	- [Encrypted Cloud Storage](#encrypted-cloud-storage) (7)
 	- [Secret Sharing](#secret-sharing) (3)
 	- [File Drop](#file-drop) (1)
@@ -594,7 +595,8 @@ A selection of free online tools and utilities, to check, test and protect your 
 - **[<img src='https://www.virustotal.com/gui/images/manifest/icon-192x192.png' width='14' alt='' /> Virus Total](https://www.virustotal.com)** - Analyses a potentially-suspicious web resources (by URL, IP, domain or file hash) to detect types of malware (*note: files are scanned publicly*). 
 - **[<img src='https://www.hardenize.com/favicon/android-chrome-192x192.png' width='14' alt='' /> Hardenize](https://www.hardenize.com/)** - Scan websites and shows a security overview, relating to factors such as HTTPS, domain info, email data, www protocols and so on. 
 - **[<img src='https://www.islegitsite.com/apple-touch-icon.png' width='14' alt='' /> Is Legit?](https://www.islegitsite.com/)** - Checks if a website or business is a scam, before buying something from it. 
-- **[<img src='https://www.shouldiremoveit.com/favicon.ico' width='14' alt='' /> Should I Remove It?](https://www.shouldiremoveit.com)** - Ever been uninstalling programs from your Windows PC and been unsure of what something is? Should I Remove It is a database of Windows software, detailing whether it is essential, harmless or dangerou[…](https://awesome-privacy.xyz/security-tools/online-tools/should-i-remove-it "View full Should I Remove It? report") 
+- **[<img src='https://www.shouldiremoveit.com/favicon.ico' width='14' alt='' /> Should I Remove It?](https://www.shouldiremoveit.com)** - Ever been uninstalling programs from your Windows PC and been unsure of what something is? Should I Remove It is a database of Windows software, detailing whether it is essential, harmless or dangerou[…](https://awesome-privacy.xyz/security-tools/online-tools/should-i-remove-it "View full Should I Remove It? report")
+- [SellersKit](https://sellerskit.online) - 30 free, browser-based e-commerce calculators, 4x6 thermal label cropper, and CSV generators with zero server uploads.
 - **[<img src='https://10minemail.com/blog/content/images/size/w256h256/2021/05/10min_mobile_icon@2x.png' width='14' alt='' /> 10 Minute Mail](https://10minemail.com/)** - Generates temporary disposable email address, to avoid giving your real details. 
 - **[<img src='https://mxtoolbox.com/favicon.ico' width='14' alt='' /> MXToolBox Mail Headers](https://mxtoolbox.com/Public/Tools/EmailHeaders.aspx)** - Tool for analyzing email headers, useful for checking the authenticity of messages, as well as knowing what info you are revealing in your outbound messages. 
 - **[<img src='https://static.netcraft.com/images/favicon.ico' width='14' alt='' /> Site Report](https://sitereport.netcraft.com/)** - A tool from Netcraft, for analysing what any given website is running, where it's located and information about its host, registrar, IP and SSL certificates. 
