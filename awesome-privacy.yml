@@ -4070,6 +4070,14 @@ categories:
         description: |
           Native MacOS app, with drag 'n drop image optimization and meta data removal.
 
+      - name: PursTech EXIF Viewer
+        url: https://www.purstech.com/tools/exif-viewer
+        github: mahad-ikram/purstech
+        icon: https://www.purstech.com/favicon.ico
+        openSource: true
+        description: |
+          Browser-only tool to inspect and strip EXIF, camera, and GPS metadata from photos locally via client-side JavaScript without uploading files to any server.
+
       notableMentions: |
         It's possible (but slower) to do this without a third-party tool.
         For Windows, right click on a file, and go to: `Properties --> Details --> Remove Properties --> Remove from this File --> Select All --> OK`.
