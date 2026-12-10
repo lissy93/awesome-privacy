@@ -3298,6 +3298,22 @@ categories:
     ###### Task Management ######
     ##############################
     - name: Task Management
+    - name: Voice Dictation
+      alternativeTo: ['dragon', 'otter.ai', 'notta', 'google docs voice typing', 'microsoft 365 dictation']
+      services:
+      - name: VoiceDeck
+        url: https://github.com/GooDAnDReaDY/VoiceDeck
+        github: GooDAnDReaDY/VoiceDeck
+        followWith: Windows, Linux
+        openSource: true
+        icon: https://raw.githubusercontent.com/GooDAnDReaDY/VoiceDeck/main/.github/assets/logo.png
+        description: |
+          VoiceDeck is a local-first voice-to-text desktop app for Windows and Linux. Press a global
+          hotkey, speak, and text lands at the cursor in any app. Recognition runs entirely on-device
+          via an isolated transcribe.cpp/ggml worker, with 78 catalogued models rated per language,
+          live streaming for supported models, microphone and system-audio capture, local translation,
+          and searchable history. No cloud, no accounts, no telemetry. MIT-licensed.
+
       alternativeTo: ['todoist', 'microsoft to do', 'ticktick', 'any.do', 'asana']
       services:
       - name: Super Productivity
