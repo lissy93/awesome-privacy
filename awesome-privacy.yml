@@ -2710,6 +2710,16 @@ categories:
           your network, comparable to Pi-hole. Open source, with a web dashboard, encrypted
           DNS, and parental controls. Needs an always-on machine, and some setup knowledge.
 
+      - name: wBlock
+        url: https://skula.me/project/wblock/
+        github: 0xCUB3/wBlock
+        icon: https://skula.me/projects/wblock/icon.png
+        followWith: Safari
+        iosApp: https://apps.apple.com/us/app/wblock-ad-blocker-for-safari/id6746388723
+        description: |
+          Free, open-source Safari ad blocker for macOS, iOS, iPadOS, and visionOS. Compiles uBlock Origin,
+          AdGuard, and ABP lists via a custom Rust engine across five native content blockers with zero telemetry.
+
       notableMentions: |
         Some VPNs have ad-tracking blocking features, such as
         [TrackStop with PerfectPrivacy](https://www.perfect-privacy.com/en/features/trackstop?a_aid=securitychecklist).
