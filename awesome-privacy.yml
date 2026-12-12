@@ -3803,13 +3803,6 @@ categories:
         and collects nothing about you.
       services:
 
-      - name: Offline Pro Tools
-        url: https://aa8601213213.github.io/offline-pro-tools/
-        github: aa8601213213/offline-pro-tools
-        openSource: true
-        description: |
-          100% local, zero-upload browser utilities for PDF, image, JSON, and file processing
-          that run entirely client-side with no tracking, accounts, or ads.
       - name: Euro-Office
         url: https://github.com/Euro-Office/DesktopEditors
         github: Euro-Office/DesktopEditors
@@ -3844,6 +3837,14 @@ categories:
     ############################
     ###### Document Tools ######
     ############################
+      - name: Offline Pro Tools
+        url: https://aa8601213213.github.io/offline-pro-tools/
+        icon: https://aa8601213213.github.io/offline-pro-tools/favicon.ico
+        github: aa8601213213/offline-pro-tools
+        openSource: true
+        description: |
+          100% local, zero-upload browser utilities for PDF, image, JSON, and file processing
+          that run entirely client-side with no tracking, accounts, or ads.
     - name: Document Tools
       alternativeTo: ['adobe reader', 'adobe acrobat']
       intro: |
