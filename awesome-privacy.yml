@@ -1429,7 +1429,15 @@ categories:
           **Download**: [Chrome](https://chrome.google.com/webstore/detail/webrtc-leak-prevent/eiadekoaikejlgdbkbdfeijglgfdalml?hl=en-GB).
           For Firefox users, you can do this through [browser settings](https://www.privacytools.io/browsers/#webrtc).
           Test for WebRTC leaks, with [browserleaks.com/webrtc](https://browserleaks.com/webrtc)
-
+      
+      - name: Nulltrace
+        url: https://nulltrace.tokenbeez.com/leak-test/
+        icon: https://nulltrace.tokenbeez.com/icon-192.png
+        github: xpaier/nulltrace
+        description: |
+          Zero-log DNS, WebRTC, IPv6, open blacklist, and Post-Quantum TLS leak test and browser shield using strictly 7 MV3 permissions (zero `<all_urls>` or page reads). Backed by a 90s volatile-RAM Go probe with MIT-licensed scoring logic and 6 proxy anti-leak templates.
+          **Download**: [Chrome](https://chromewebstore.google.com/detail/meocdhhiconlpjcbedkohiojogkjhiog) - [Edge](https://microsoftedge.microsoft.com/addons/detail/gmidfccfjjkgfgopgjjiaalmmhehmfpa)
+        
       - name: Canvas Fingerprint Blocker
         url: https://add0n.com/canvas-fingerprint-blocker.html
         icon: https://cdn.webextension.org/icons/canvas-fingerprint-blocker128.png
