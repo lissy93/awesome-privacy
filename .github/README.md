@@ -53,7 +53,7 @@ corporations, governments, and hackers from logging, storing or selling your per
 	- [DNS Providers](#dns-providers) (3)
 	- [DNS Clients](#dns-clients) (5)
 	- [Firewalls](#firewalls) (14)
-	- [Ad Blockers](#ad-blockers) (7)
+	- [Ad Blockers](#ad-blockers) (8)
 	- [Host Block Lists](#host-block-lists) (6)
 	- [Router Firmware](#router-firmware) (2)
 	- [Network Analysis](#network-analysis) (3)
@@ -875,6 +875,7 @@ detect certain content based on pattern matching
 - **[<img src='https://rethinkdns.com/ico/app_icon.svg' width='14' alt='' /> RethinkDNS & Firewall](https://rethinkdns.com/app)** - Free and open source ad-blocker and a firewall for Android 6+ (no root required). 
 - **[<img src='https://raw.githubusercontent.com/gorhill/uBlock/master/src/img/ublock.svg' width='14' alt='' /> uBlock Origin](https://github.com/gorhill/uBlock)** - Light-weight, fast browser extension for Firefox and Chromium (Chrome, Edge, Brave Opera etc), that blocks tracking, ads and known malware. uBlock is easy-to-use out-of-the-box, but also has a highly[…](https://awesome-privacy.xyz/networking/ad-blockers/ublock-origin "View full uBlock Origin report") 
 - **[<img src='https://avatars.githubusercontent.com/u/8361145?s=256&v=4' width='14' alt='' /> AdGuard Home](https://adguard.com/en/adguard-home/overview.html)** - Self-hosted, network-wide DNS server that blocks ads and trackers for every device on your network, comparable to Pi-hole. Open source, with a web dashboard, encrypted DNS, and parental controls. Need[…](https://awesome-privacy.xyz/networking/ad-blockers/adguard-home "View full AdGuard Home report") 
+- **[<img src='https://raw.githubusercontent.com/irbis-sh/zen-desktop/master/assets/logo.svg' width='14' alt='' /> Zen](https://irbis.sh/zen/)** - System-wide ad-blocker that works in many apps, not just the browser. Runs entirely on your device and supports browser extension-style filter rules, from blocking requests to hiding page elements. Ea[…](https://awesome-privacy.xyz/networking/ad-blockers/zen "View full Zen report") 
 
 <details>
 <summary>✳️ <b>Notable Mentions</b></summary>
