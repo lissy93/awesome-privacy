@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:23:58Z",
+  "generatedAt": "2026-12-14T21:13:50Z",
   "processedShas": [
     "02125ec429ec1ce9c5acdec1604703cb058a7887",
     "02231fb0a59ee43f93c6d0143640284cb7587d71",
@@ -121,6 +121,7 @@
     "79df8a27a82ce99b87b498fe9c3759ca70523d4e",
     "7a3286122e197a9b5836cfcd73fca768ccf6f50e",
     "7bac41fe2e60a38e22a3a723d4f0af28cfe0661d",
+    "7c5e3b9e2a849844978456290b211399ae649c96",
     "7d6dc39480cb006a73f82615f46b3b9322d4523a",
     "7dd8e9943c9a138710901ecf1bf4775b6167629a",
     "81c6367b10f514409659cbc2f32e5e49301bf3a9",
@@ -552,12 +553,52 @@
     912,
     913,
     914,
+    915,
     916,
     919,
+    921,
     922,
-    924
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    931,
+    932,
+    933,
+    935,
+    937,
+    939,
+    940,
+    941,
+    944,
+    945
   ],
   "entries": [
+    {
+      "date": "2026-12-14",
+      "sha": "7c5e3b9e2a849844978456290b211399ae649c96",
+      "pr": {
+        "number": 930,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/930",
+        "author": "anfragment",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/63124320?v=4"
+      },
+      "changes": {
+        "services": {
+          "added": [
+            {
+              "name": "Zen",
+              "category": "Networking",
+              "section": "Ad Blockers"
+            }
+          ]
+        },
+        "sections": {},
+        "categories": {}
+      }
+    },
     {
       "date": "2026-11-30",
       "sha": "7d6dc39480cb006a73f82615f46b3b9322d4523a",
@@ -7853,6 +7894,146 @@
   ],
   "rejections": [
     {
+      "date": "2026-12-13",
+      "title": "Add Nulltrace (zero-log DNS/WebRTC/IPv6 leak test & browser shield)",
+      "pr": {
+        "number": 945,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/945",
+        "author": "xpaier",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/5133999?v=4"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Add Offline Pro Tools",
+      "pr": {
+        "number": 944,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/944",
+        "author": "Aa8601213213",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/137031491?v=4"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Add Voice Dictation section (VoiceDeck)",
+      "pr": {
+        "number": 941,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/941",
+        "author": "GooDAnDReaDY",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/35633661?v=4"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Add Amnis to Virtual Private Networks section",
+      "pr": {
+        "number": 940,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/940",
+        "author": "cool3401",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/266774107?v=4"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Add PursTech EXIF Viewer in Metadata Removal",
+      "pr": {
+        "number": 937,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/937",
+        "author": "mahad-ikram",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/269481544?v=4"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Adds Emojery to Browser Extensions",
+      "pr": {
+        "number": 935,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/935",
+        "author": "khasky",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/6174042?v=4"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Add Clipy to File Drop",
+      "pr": {
+        "number": 933,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/933",
+        "author": "JunWeiUp",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/18394571?v=4"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Add FileForge to PDF Tools",
+      "pr": {
+        "number": 932,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/932",
+        "author": "andronaft",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/24518641?v=4"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Add myonlineimages.top under Image Editors",
+      "pr": {
+        "number": 931,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/931",
+        "author": "yhlzluo",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/6982299?v=4"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Add Fizzdoc to Document Tools",
+      "pr": {
+        "number": 929,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/929",
+        "author": "kingrishabdugar",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/56007479?v=4"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Adds HushOS to Encrypted Cloud Storage",
+      "pr": {
+        "number": 928,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/928",
+        "author": "TheBinaryGuy",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/13674136?v=4"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Adds Brieftaube to Email Clients",
+      "pr": {
+        "number": 927,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/927",
+        "author": "dockay",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/8377549?v=4"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Add KashCake to Calendar",
+      "pr": {
+        "number": 926,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/926",
+        "author": "one-kash",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/26795040?v=4"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Add PdfWord – free browser-based PDF tools",
+      "pr": {
+        "number": 925,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/925",
+        "author": "pdfwordtools",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/341140437?v=4"
+      }
+    },
+    {
       "date": "2026-11-29",
       "title": "Add vDNS (iOS & iPadOS on-device DoH client) under DNS Clients",
       "pr": {
@@ -7873,6 +8054,16 @@
       }
     },
     {
+      "date": "2026-11-30",
+      "title": "Add Liora PDF Tools in PDF Tools",
+      "pr": {
+        "number": 921,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/921",
+        "author": "imfarhanaslam",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/18443687?v=4"
+      }
+    },
+    {
       "date": "2026-11-29",
       "title": "Add VibeShield to Developer Tools",
       "pr": {
@@ -7890,6 +8081,16 @@
         "url": "https://github.com/lissy93/awesome-privacy/pull/916",
         "author": "zc4414194",
         "authorAvatar": "https://avatars.githubusercontent.com/u/176639157?v=4"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Add PDFCraft Studio under Online Tools",
+      "pr": {
+        "number": 915,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/915",
+        "author": "Vishnu-cod",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/136929084?v=4"
       }
     },
     {
