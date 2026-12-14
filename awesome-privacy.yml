@@ -1996,6 +1996,13 @@ categories:
             A tool from Netcraft, for analysing what any given website is running, where it's located and information about its
             host, registrar, IP and SSL certificates.
 
+        - name: Fingerprint
+          url: https://fprint.morgunov.tech
+          github: morgunovtech/Fingerprint
+          description: |
+            A browser privacy check: what gets learned about you while a website opens — six steps from switching on
+            your laptop to a loaded page, on your real data and in plain words, and what to do at each step.
+
       wordOfWarning: >
         Browsers are inherently insecure, be careful when uploading, or entering personal details.
 
