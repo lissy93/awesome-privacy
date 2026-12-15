@@ -4121,6 +4121,15 @@ categories:
         Therefore, to protect your privacy, you should erase/ overwrite data from
         the disk, before you destroy, sell or give away a hard drive.
       services:
+      - name: optout-homelab
+        url: https://github.com/onepulp/optout-homelab
+        github: onepulp/optout-homelab
+        openSource: true
+        icon: https://raw.githubusercontent.com/onepulp/optout-homelab/main/docs/logo.png
+        description: |
+          Self-hosted web dashboard and daily runner for f-ck_data_brokers that automates data-broker opt-out requests and
+          redacts your personal info before triaging unclear replies with your own AI model.
+      
       - name: Eraser
         url: https://eraser.heidi.ie
         followWith: Windows
