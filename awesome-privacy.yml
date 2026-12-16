@@ -1279,6 +1279,15 @@ categories:
           accepts crypto, doesn't KYC and you can delete your logs.
         acceptsCrypto: true
 
+      - name: priveSIM
+        url: https://privesim.com
+        icon: https://privesim.com/apple-touch-icon.png
+        acceptsCrypto: true
+        description: |
+          Prepaid travel data eSIMs for 177 countries and regional zones, paid in Monero,
+          Bitcoin, Lightning, or other crypto with no account or ID required. Data-only
+          (no voice/SMS). Tor mirror available.
+
     ################################
     ###### Team Collaboration ######
     ################################
