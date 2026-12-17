@@ -78,7 +78,7 @@ corporations, governments, and hackers from logging, storing or selling your per
 	- [Maps & Navigation](#maps--navigation) (1)
 	- [Accessibility](#accessibility) (1)
 	- [Office Suites](#office-suites) (3)
-	- [Document Tools](#document-tools) (1)
+	- [Document Tools](#document-tools) (2)
 - **Utilities**
 	- [Virtual Machines](#virtual-machines) (3)
 	- [PGP Managers](#pgp-managers) (10)
@@ -1343,6 +1343,7 @@ These tools can handle the basic operations of their commercial
 equivalents without compromising your privacy.
 
 - **[<img src='https://www.bentopdf.com/images/favicon.svg' width='14' alt='' /> BentoPDF](https://bentopdf.com)** - A self-hosted toolkit for simple and advanced operations to edit, sign and prepare your PDF files from within your browser. All processing happens locally on your device. 
+- **[<img src='https://statementdrop.com/favicon.ico' width='14' alt='' /> StatementDrop](https://statementdrop.com/)** - Browser-local converter for bank statement PDFs and financial formats (QFX, QBO, OFX, QIF, CSV, Excel) with balance reconciliation. Files are parsed entirely in your browser and are never uploaded. 
 
 <p align="right"><sup><a href="#top">⬆️ [Back to Top]</a></sub></p>
 
