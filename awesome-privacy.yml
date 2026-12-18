@@ -3215,10 +3215,9 @@ categories:
         securityAudited: false
         icon: https://noteelus.github.io/assets/icon-64.png
         description: |
-          Offline-first Markdown notes app built with Kotlin Multiplatform (GNU AGPL-3.0).
-          Includes live math tables, charts, offline 2D/3D travel maps, Spaces, a weekly agenda,
-          an infinite whiteboard, and client-side encrypted vaults with a recovery key.
-          No account, server, or telemetry; optional Google Drive sync uses your own Drive.
+          Offline-first Markdown notes app (AGPL-3.0) with live math tables, charts,
+          offline 2D/3D maps, and client-side encrypted vaults. No account or telemetry;
+          optional sync uses your own Google Drive.
 
       notableMentions: |
         If you are already tied into Evernote, One Note etc, then [SafeRoom](https://www.getsaferoom.com)
