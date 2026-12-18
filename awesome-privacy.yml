@@ -3207,6 +3207,19 @@ categories:
           only outbound call is a daily update check. No mobile apps (PWA), no end-to-end
           encryption.
 
+      - name: Noteelus
+        url: https://noteelus.github.io/
+        github: Noteelus/Noteelus
+        followWith: MacOS, Windows, Android
+        openSource: true
+        securityAudited: false
+        icon: https://noteelus.github.io/assets/icon-64.png
+        description: |
+          Offline-first Markdown notes app built with Kotlin Multiplatform (GNU AGPL-3.0).
+          Includes live math tables, charts, offline 2D/3D travel maps, Spaces, a weekly agenda,
+          an infinite whiteboard, and client-side encrypted vaults with a recovery key.
+          No account, server, or telemetry; optional Google Drive sync uses your own Drive.
+
       notableMentions: |
         If you are already tied into Evernote, One Note etc, then [SafeRoom](https://www.getsaferoom.com)
         is a utility that encrypts your entire notebook, before it is uploaded to the cloud.
