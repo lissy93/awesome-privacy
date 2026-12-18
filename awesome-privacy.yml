@@ -1995,7 +1995,12 @@ categories:
           description: |
             A tool from Netcraft, for analysing what any given website is running, where it's located and information about its
             host, registrar, IP and SSL certificates.
-
+      
+      notableMentions:
+        - name: Avernic Privacy
+          url: https://avernicprivacy.com
+          description: Avernic is an independent personal privacy tool that helps consumers solve common privacy problems, get started with improving their privacy, and prioritize practical improvements before purchasing additional tools. Proprietary, US-only service.
+      
       wordOfWarning: >
         Browsers are inherently insecure, be careful when uploading, or entering personal details.
 
