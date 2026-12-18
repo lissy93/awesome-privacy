@@ -5522,6 +5522,15 @@ categories:
     - name: Music Players
       alternativeTo: ['spotify', 'apple music', 'google play music', 'amazon music', 'pandora']
       services:
+      - name: Mooziac
+        url: https://mooziac.pages.dev
+        icon: https://mooziac.pages.dev/assets/MOOZIAC.png
+        openSource: true
+        github: shirkeharsh/mooziac
+        description: |
+          Native, ad-free YouTube Music and 4K YouTube client for macOS, Windows, and Android.
+          Built with Swift, WinUI 3, and Jetpack Compose with synchronized lyrics,
+          SponsorBlock ad-skipping, Listen Along rooms, and zero telemetry.
       - name: Feishin
         url: https://github.com/jeffvli/feishin
         icon: https://raw.githubusercontent.com/jeffvli/feishin/refs/heads/development/media/feishin.svg
