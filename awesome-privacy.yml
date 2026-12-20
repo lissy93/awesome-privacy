@@ -137,7 +137,18 @@ categories:
         description: |
           Turn a recovery key, password, or other secret into 3 cards you can keep in
           different places. Open-source, client-side only, with an offline recovery page.
+      - name: Falsefloor
+        url: https://github.com/ardatarhan/falsefloor
+        icon: https://raw.githubusercontent.com/ardatarhan/falsefloor/main/extension/icons/icon128.png
+        github: ardatarhan/falsefloor
+        openSource: true
+        description: |
+          Zero-network Firefox and Chromium browser vault that encrypts passwords, 2FA TOTP,
+          WebAuthn passkeys, cookies, and browsing history inside a local 2 MiB VeraCrypt-style
+          dual-slot container (Argon2id + AES-256-GCM) with plausible deniability and optional
+          Apple Silicon Secure Enclave device binding.
 
+            
       notableMentions:
       - name: Password Safe
         url: https://www.pwsafe.org
