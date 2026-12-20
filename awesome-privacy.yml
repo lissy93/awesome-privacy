@@ -143,10 +143,9 @@ categories:
         github: ardatarhan/falsefloor
         openSource: true
         description: |
-          Zero-network Firefox and Chromium browser vault that encrypts passwords, 2FA TOTP,
-          WebAuthn passkeys, cookies, and browsing history inside a local 2 MiB VeraCrypt-style
-          dual-slot container (Argon2id + AES-256-GCM) with plausible deniability and optional
-          Apple Silicon Secure Enclave device binding.
+          Zero-network Firefox and Chromium vault encrypting passwords, 2FA, passkeys,
+          cookies, and history in a local 2 MiB VeraCrypt-style dual-slot container
+          with plausible deniability.
 
             
       notableMentions:
