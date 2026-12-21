@@ -5795,6 +5795,16 @@ categories:
     - name: Audio Editors & Recorders
       alternativeTo: ['adobe audition', 'garageband', 'fl studio', 'ableton live']
       services:
+      - name: Audio Visualizer Online
+        url: https://audiovisualizeronline.com
+        github: soler-yang/webcodecs-audio-visualizer-starter
+        icon: https://audiovisualizeronline.com/favicon.ico
+        followWith: Web
+        openSource: true
+        description: |
+          Client-side Web Audio spectrum visualizer, BPM/key analyzer, LUFS loudness meter,
+          and WebCodecs video/SVG waveform exporter. All audio decoding and rendering runs
+          locally in the browser with no file uploads or account required.
       - name: Audacity
         followWith: Windows, Mac OS, Linux
         description: |
