@@ -1926,6 +1926,13 @@ categories:
           description: |
             Shows your IP address, and other associated details (location, ISP, WebRTC check, DNS, and lots more).
 
+        - name: Pax DNS & WebRTC Leak Test
+          url: https://paxproxy.org/en/tools/dns-leak-test/
+          icon: https://paxproxy.org/assets/pax-icon.png
+          description: |
+            Browser-based DNS leak test to see which resolvers handle your queries behind a VPN or proxy,
+            with a companion WebRTC leak check at paxproxy.org/en/tools/webrtc-leak-test/.
+
         - name: EXIF Remove
           url: https://www.exifremove.com
           icon: https://www.exifremove.com/favicon.ico
