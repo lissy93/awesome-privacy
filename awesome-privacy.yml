@@ -1386,6 +1386,14 @@ categories:
         is able to be loaded and executed while your browsing.<br>
         Before installing anything, you should read the Word of Warning section below.
       services:
+      - name: Formise Zero-Upload PDF Toolkit
+        url: https://formise.app/tools
+        github: leonvarga-dev/formise-chrome-extension
+        openSource: true
+        description: |
+          Open-source (MIT) Manifest V3 browser extension that inspects PDFs strictly in local
+          browser RAM (zero uploads, zero telemetry, contextMenus-only permission) for
+          Dynamic XFA locks, portal file-size limits, and embedded /JavaScript triggers.
       - name: Privacy Badger
         url: https://privacybadger.org/
         icon: https://i.ibb.co/8Y1ds5X/privacy-badger.png
