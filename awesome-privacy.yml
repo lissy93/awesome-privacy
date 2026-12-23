@@ -1876,6 +1876,13 @@ categories:
             Checks if your credentials (Email address or Password) have been compromised in a data breach.
             See also Firefox Monitor.
 
+        - name: Morte Digital
+          url: https://mortedigital.com.br
+          icon: https://mortedigital.com.br/icone.svg
+          description: |
+            Portuguese-language directory with direct account-deletion links and step-by-step guides for Brazilian
+            services (banks, marketplaces, social networks, streaming). Also generates LGPD data-deletion requests.
+
         - name: εxodus
           url: https://reports.exodus-privacy.eu.org
           icon: https://i.ibb.co/Vvq8XrM/Exodus.png
