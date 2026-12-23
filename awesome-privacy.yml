@@ -1843,10 +1843,8 @@ categories:
         icon: https://solwhalelabs.com/assets/mark.svg
         openSource: true
         description: |
-          Open-source (MIT) offline Android and desktop spyware and stalkerware indicator scanner
-          with zero INTERNET permission on Android and 127.0.0.1 local execution on desktop.
-          Checks 615 verbatim AssoEchap stalkerware package IDs on Android and 1,438 Amnesty Tech
-          NSO indicators plus 614 Android IDs on desktop.
+          Open-source (MIT) offline spyware and stalkerware indicator scanner for Android and desktop.
+          The Android app declares no INTERNET permission, and the desktop build runs locally.
 
       wordOfWarning: |
         Too many installed apps will increase your attack surface - only install applications that you need.
