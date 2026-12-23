@@ -1837,6 +1837,17 @@ categories:
         description: |
           A radio frequency scanner app for Android with recon and offensive capabilities.
 
+      - name: NullSpy
+        url: https://solwhalelabs.com/spyware-check/
+        github: solwhalelabs/phone-scanner-android
+        icon: https://solwhalelabs.com/assets/mark.svg
+        openSource: true
+        description: |
+          Open-source (MIT) offline Android and desktop spyware and stalkerware indicator scanner
+          with zero INTERNET permission on Android and 127.0.0.1 local execution on desktop.
+          Checks 615 verbatim AssoEchap stalkerware package IDs on Android and 1,438 Amnesty Tech
+          NSO indicators plus 614 Android IDs on desktop.
+
       wordOfWarning: |
         Too many installed apps will increase your attack surface - only install applications that you need.
         Be sure to check the permissions, and what data an app has access to prior to installation.
