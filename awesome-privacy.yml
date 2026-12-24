@@ -5549,6 +5549,17 @@ categories:
           Plays almost any audio or video format locally, with no ads, trackers or telemetry.
           VLC has many powerful features and settings, but the UI can initially be hard to use.
 
+      - name: rpv
+        url: https://pedronalis.github.io/rpv/
+        icon: https://raw.githubusercontent.com/pedronalis/rpv/main/site/assets/favicon.svg
+        github: pedronalis/rpv
+        openSource: true
+        description: |
+          Free, GPL-3.0-or-later local video player for Windows and Linux built
+          in Rust and Vulkan 1.3 with no FFmpeg, no account, and no telemetry.
+          Includes real-time grain-preserving 2x anime restoration and
+          camera-pan interpolation, with Ed25519-signed releases.
+
     - name: Photo Management
       alternativeTo: ['google photos', 'windows photo viewer', 'adobe lightroom', 'apple photos', 'irfanview']
       services:
