@@ -1926,6 +1926,17 @@ categories:
           description: |
             Shows your IP address, and other associated details (location, ISP, WebRTC check, DNS, and lots more).
 
+        - name: WebRTC Leak Test
+          url: https://onlinepcdoctor.com/webrtc-leak-test/
+          icon: https://onlinepcdoctor.com/wp-content/uploads/2026/12/cropped-online-pc-doctor-site-icon-270x270-1.png
+          openSource: false
+          description: |
+            Checks which local and public addresses your browser hands out through WebRTC, which is the
+            usual reason a VPN user still sees their home IP. Explains how to read the randomised ".local"
+            addresses modern browsers report, and what to change once a leak shows up.
+            A separate [DNS leak test](https://onlinepcdoctor.com/dns-leak-test/) covers which resolver is
+            answering your queries, which is a different failure from the WebRTC one.
+
         - name: EXIF Remove
           url: https://www.exifremove.com
           icon: https://www.exifremove.com/favicon.ico
