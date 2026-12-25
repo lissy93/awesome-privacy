@@ -3081,6 +3081,16 @@ categories:
     - name: Digital Notes
       alternativeTo: ['evernote', 'microsoft onenote', 'google keep', 'apple notes', 'simplenote', 'notion']
       services:
+      - name: Annapurna
+        url: https://github.com/ShashankS1011/Annapurna
+        github: ShashankS1011/Annapurna
+        followWith: Android
+        openSource: true
+        securityAudited: true
+        icon: https://raw.githubusercontent.com/ShashankS1011/Annapurna/master/docs/annapurna-logo.png
+        androidApp: io.github.shashanks1011.annapurna
+        description: |
+          Annapurna is a free, 100% offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
       - name: Standard Notes
         url: https://standardnotes.com
         github: standardnotes/app
