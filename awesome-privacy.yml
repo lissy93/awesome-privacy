@@ -3874,6 +3874,14 @@ categories:
           A self-hosted toolkit for simple and advanced operations to edit, sign
           and prepare your PDF files from within your browser. All processing
           happens locally on your device.
+      - name: bank-statement-audit
+        url: https://github.com/n9896027/bank-statement-audit
+        github: n9896027/bank-statement-audit
+        openSource: true
+        description: |
+          An offline, zero-network Python CLI that audits exported bank statement
+          files (QBO, QFX, OFX, IIF, CSV) for exact-cent balance errors and
+          duplicate FITIDs, shipped with a 30-PDF synthetic parser benchmark.
 
   - name: Utilities
     sections:
