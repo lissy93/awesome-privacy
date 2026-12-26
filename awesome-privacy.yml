@@ -3207,6 +3207,15 @@ categories:
           only outbound call is a daily update check. No mobile apps (PWA), no end-to-end
           encryption.
 
+      - name: LeanMark
+        url: https://abooodbah.github.io/leanmark/
+        github: abooodbah/leanmark
+        icon: https://abooodbah.github.io/leanmark/assets/leanmark-icon.png
+        openSource: true
+        followWith: Windows, Linux, macOS preview
+        description: |
+          WRITE YOUR DESCRIPTION HERE (50-250 characters, include a drawback)
+
       notableMentions: |
         If you are already tied into Evernote, One Note etc, then [SafeRoom](https://www.getsaferoom.com)
         is a utility that encrypts your entire notebook, before it is uploaded to the cloud.
