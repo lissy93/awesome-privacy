@@ -1279,6 +1279,17 @@ categories:
           accepts crypto, doesn't KYC and you can delete your logs.
         acceptsCrypto: true
 
+      - name: Skytelecom
+        url: https://skytelecom.io
+        icon: https://skytelecom.io/apple-touch-icon.png
+        iosApp: https://apps.apple.com/app/id6760398439
+        androidApp: com.skytelecom.io
+        acceptsCrypto: true
+        description: |
+          Skytelecom is a global telecommunications platform offering secure VoIP calls,
+          customizable caller ID, SMS messaging, SIP trunking, and HLR lookup services.
+          Available on web, iOS, and Android, with cryptocurrency payments.
+
     ################################
     ###### Team Collaboration ######
     ################################
