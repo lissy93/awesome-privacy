@@ -3214,7 +3214,9 @@ categories:
         openSource: true
         followWith: Windows, Linux, macOS preview
         description: |
-          WRITE YOUR DESCRIPTION HERE (50-250 characters, include a drawback)
+          A read-only Markdown viewer that renders offline, with raw HTML off and remote
+          content blocked. No telemetry. It's designed for speed and efficiency, for
+          viewing the files handed off during agentic development. It can't edit files.
 
       notableMentions: |
         If you are already tied into Evernote, One Note etc, then [SafeRoom](https://www.getsaferoom.com)
