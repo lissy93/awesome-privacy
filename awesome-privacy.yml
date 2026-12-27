@@ -1279,6 +1279,15 @@ categories:
           accepts crypto, doesn't KYC and you can delete your logs.
         acceptsCrypto: true
 
+      - name: NoIDeSim
+        url: https://www.noidesim.com
+        icon: https://www.noidesim.com/apple-touch-icon.png
+        description: |
+          Data-only travel eSIMs for 180+ countries with no account, no email and no ID.
+          Buy on the website, over Tor or in Telegram, and pay with USDT, TON, Monero,
+          Litecoin or Telegram Stars.
+        acceptsCrypto: true
+
     ################################
     ###### Team Collaboration ######
     ################################
