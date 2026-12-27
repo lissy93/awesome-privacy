@@ -2931,17 +2931,6 @@ categories:
         Web, VPS, storage and managed app hosting, from privacy-conscious
         providers that own and run their own infrastructure
       services:
-      - name: NoctHost
-        url: https://nocthost.com/nocthost-cloud
-        icon: https://nocthost.com/icon.svg
-        openSource: false
-        securityAudited: false
-        acceptsCrypto: true
-        description: |
-          Estonian European NVMe KVM cloud provider (Nocthost OU, AS218109)
-          operating its own AMD EPYC infrastructure in Amsterdam and Frankfurt
-          with native dual-stack IPv4/IPv6, hourly billing, and Bitcoin, Monero,
-          and USDT/USDC payments.
       - name: Njalla
         url: https://njal.la/servers/
         icon: https://njal.la/favicon.ico
@@ -2987,6 +2976,18 @@ categories:
           Swiss web hosting, VPS and OpenStack cloud, from a company that builds and runs its own
           datacenters and network (AS29222). ISO 27001 certified since 2018, and Swiss law keeps it outside
           the 14 Eyes and the CLOUD Act. Card payment only, so there is no anonymous signup.
+
+      - name: NoctHost
+        url: https://nocthost.com/nocthost-cloud
+        icon: https://nocthost.com/icon.svg
+        openSource: false
+        securityAudited: false
+        acceptsCrypto: true
+        description: |
+          Estonian European NVMe KVM cloud provider (Nocthost OU, AS218109)
+          operating its own AMD EPYC infrastructure in Amsterdam and Frankfurt
+          with native dual-stack IPv4/IPv6, hourly billing, and Bitcoin, Monero,
+          and USDT/USDC payments.
 
       notableMentions: |
         See also: [Bahnhof](https://bahnhof.cloud), which offers high-security hosting from its own data
