@@ -5446,6 +5446,9 @@ categories:
         followWith: Reddit
 
       notableMentions:
+      - name: LibreShorts
+        url: https://github.com/harvatechs/LibreShorts
+        description: An open-source, portrait-only YouTube Shorts viewer for Android with zero tracking, no Google account, and built-in usage timers (forked from LibreTube, GPL-3.0).
       - name: NewPipe
         url: https://newpipe.schabi.org
         description: An open source, privacy-respecting YouTube client for Android.
