@@ -4811,6 +4811,17 @@ categories:
           with your name, email and commit metadata stripped, optionally over Tor. Anonymity
           isn't perfect, and the hosted service has had abuse-related downtime.
 
+      - name: Zytto
+        url: https://github.com/webinadvance/zytto
+        github: webinadvance/zytto
+        openSource: true
+        description: |
+          Local masking proxy for AI coding CLIs. Runs beside Claude Code (and other
+          agentic tools like Antigravity CLI), replaces names, emails, paths and keys
+          with consistent pseudonyms before anything leaves your machine, and reverses
+          the substitutions in responses. The model never sees who you are.
+
+
   - name: Smart Home & IoT
     sections:
     - name: Voice Assistants
