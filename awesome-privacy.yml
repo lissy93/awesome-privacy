@@ -3875,7 +3875,26 @@ categories:
           and prepare your PDF files from within your browser. All processing
           happens locally on your device.
 
-  - name: Utilities
+    - name: Writing Tools
+      alternativeTo: ['grammarly', 'languagetool']
+      intro: |
+        Grammar checkers usually send everything you type to someone else's
+        server. These ones check your writing on your own device instead.
+      services:
+      - name: TextWarden
+        url: https://textwarden.io/
+        github: PhilipSchmid/textwarden
+        icon: https://textwarden.io/site/mascot.svg
+        openSource: true
+        description: |
+          Grammar checker for macOS that proofreads on your Mac by default,
+          with no account, subscription or telemetry. English is checked by
+          the bundled Harper engine, other languages through a LanguageTool
+          server you run locally. It needs Accessibility permission to read
+          the text field you are typing in, and remote writing providers are
+          opt-in only.
+
+- name: Utilities
     sections:
     ##############################
     ###### Virtual Machines ######
