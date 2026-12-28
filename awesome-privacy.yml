@@ -3894,7 +3894,7 @@ categories:
           the text field you are typing in, and remote writing providers are
           opt-in only.
 
-- name: Utilities
+  - name: Utilities
     sections:
     ##############################
     ###### Virtual Machines ######
