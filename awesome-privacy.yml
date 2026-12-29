@@ -3875,6 +3875,16 @@ categories:
           and prepare your PDF files from within your browser. All processing
           happens locally on your device.
 
+      - name: Easy Seal
+        url: https://seal.oncebench.com/en
+        github: youyinian288/easy-seal-opensource
+        icon: https://seal.oncebench.com/icon-512.png
+        openSource: true
+        description: |
+          A 100% browser-local electronic seal maker, physical stamp background remover,
+          and PDF stamper with vector-safe flattening and multi-page cross-page seals.
+          All rendering and PDF processing run offline on your device with zero uploads.
+
   - name: Utilities
     sections:
     ##############################
