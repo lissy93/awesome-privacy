@@ -1410,6 +1410,18 @@ categories:
           [Chrome](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en-GB) -
           [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/ublock-origin/)
 
+      - name: Smart Downloader
+        url: https://smart-downloader.com/
+        github: guanjianlujing20/smart-downloader-extension
+        icon: https://smart-downloader.com/icon.svg
+        openSource: true
+        description: |
+          Open-source, local-first browser extension and web tool that detects desktop software download
+          queries locally on Google, Bing, and DuckDuckGo and verifies official Windows/macOS publisher
+          links so users avoid fake download ads and adware mirrors. No account required, zero search
+          history stored, and zero hosted binaries. **Download**:
+          [Chrome](https://chromewebstore.google.com/detail/lbcfdkicmgkgibiejblojmgfphhaejah)
+
       - name: Firefox Multi-Account Containers
         github: mozilla/multi-account-containers
         icon: https://addons.mozilla.org/user-media/addon_icons/782/782160-64.png
