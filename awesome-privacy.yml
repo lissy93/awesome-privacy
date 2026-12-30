@@ -4111,6 +4111,15 @@ categories:
     ##########################
     ###### Data Erasers ######
     ##########################
+      - name: LocalMetaClean
+        url: https://localmetaclean.com/
+        github: wangbohua2942/mp4-atom-stripper
+        icon: https://localmetaclean.com/icon.svg
+        description: |
+          Free, client-side metadata viewer and remover for MP4/MOV/M4V videos, PDFs, and JPG/PNG/WebP photos.
+          Strips GPS coordinates, device tags, timestamps, and XMP/C2PA blocks directly in browser memory without
+          cloud uploads or re-encoding. Powered by the MIT-licensed mp4-atom-stripper ISO BMFF engine.
+
     - name: Data Erasers
       intro: |
         Simply deleting data, does
