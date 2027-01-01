@@ -2732,6 +2732,16 @@ categories:
           Free, open-source Safari ad blocker for macOS, iOS, iPadOS, and visionOS. Compiles uBlock Origin,
           AdGuard, and ABP lists via a custom Rust engine across five native content blockers with zero telemetry.
 
+      - name: Holeberry
+        url: https://holeberryapp.com/
+        github: pedrovieira/Holeberry
+        icon: https://holeberryapp.com/assets/favicon-v2.png
+        followWith: macOS
+        openSource: true
+        description: |
+          Open-source native macOS menu bar app to monitor and control Pi-hole (v5 and v6) servers,
+          with query stats, timed blocking pause and domain unblocking. Requires macOS 14+ and a Pi-hole instance.
+
       notableMentions: |
         Some VPNs have ad-tracking blocking features, such as
         [TrackStop with PerfectPrivacy](https://www.perfect-privacy.com/en/features/trackstop?a_aid=securitychecklist).
