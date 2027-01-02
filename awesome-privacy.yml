@@ -4092,6 +4092,16 @@ categories:
         description: |
           Native MacOS app, with drag 'n drop image optimization and meta data removal.
 
+      - name: EXIF Frame Studio
+        url: https://www.yuejie.top/seeora/tools/exif-frame-cleaner/
+        icon: https://www.yuejie.top/seeora/assets/icon-1024.png
+        github: chengxiansheng1/exif-frame-studio
+        openSource: true
+        followWith: Web
+        description: |
+          Single-file client-side HTML tool that inspects and strips JPEG EXIF/GPS metadata locally with zero uploads.
+          Drawback: suited for single-image browser workflows rather than CLI batch processing.
+
       notableMentions: |
         It's possible (but slower) to do this without a third-party tool.
         For Windows, right click on a file, and go to: `Properties --> Details --> Remove Properties --> Remove from this File --> Select All --> OK`.
