@@ -4094,12 +4094,13 @@ categories:
 
       - name: EXIF Frame Studio
         url: https://www.yuejie.top/seeora/tools/exif-frame-cleaner/
+        icon: https://www.yuejie.top/seeora/assets/icon-1024.png
         github: chengxiansheng1/exif-frame-studio
         openSource: true
         followWith: Web
         description: |
-          Zero-dependency, single-file HTML tool that inspects and strips GPS coordinates and EXIF metadata from photos
-          100% locally in your browser with zero server uploads, plus optional clean camera-metadata framing.
+          Single-file client-side HTML tool that inspects and strips JPEG EXIF/GPS metadata locally with zero uploads.
+          Drawback: suited for single-image browser workflows rather than CLI batch processing.
 
       notableMentions: |
         It's possible (but slower) to do this without a third-party tool.
